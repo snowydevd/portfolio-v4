@@ -1,0 +1,41 @@
+import Image from "next/image";
+import FixedCard from "@/components/ux/FixedCard";
+import {Timeline} from "@/components/ux/TimeLine";
+import Projects from "@/components/ux/Projects";
+
+export default function Home() {
+  return (
+    <main className="flex justify-center min-h-screen m-32">
+      {/* FixedCard column */}
+      <div className="w-1/4">
+        <FixedCard />
+      </div>
+      {/* Info column */}
+      <section className="w-1/2 ml-8">
+        {/* ABOUT ME */}
+        <div>
+          <h2 className="text-3xl font-semibold">About Me</h2>
+          <ul className="list-disc gap-2 flex flex-col">
+            <li ><p>19 Years Old.</p></li>
+            <li><p>Uruguay.</p></li>
+            <li><p>Studying Software Engineering at ORT University.</p></li>
+            <li><p>Learning new technologies and improving my skills every day.</p></li>
+            <li><p className="text-green-700">Open to work.</p></li>
+          </ul>
+        </div>
+
+        {/* EXPERIENCE */}
+        <div className="mt-16 ">
+          <h2 className="text-3xl font-semibold">Experience</h2>
+          <Timeline />
+        </div>
+
+        {/* PROJECTS */}
+        <section className="mt-16">
+          <h2 className="text-3xl font-semibold mb-8">Projects</h2>
+          <Projects />
+        </section>
+      </section>
+    </main>
+  );
+}
