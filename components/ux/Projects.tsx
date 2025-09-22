@@ -87,7 +87,6 @@ export default function Projects() {
                 <TooltipTrigger>
                     <div className="flex justify-start flex-col cursor-pointer bg-card border-b">
                         <div className="p-4 flex flex-col items-start items-center">
-                        
                             <h3 className="text-lg font-semibold">{project.title}</h3>
                             {project.company ? <p className="text-sm text-muted-foreground">{project.company}</p> : <p className='text-sm text-muted-foreground'>FreeLance</p>}
                             <p className="text-sm text-muted-foreground">{project.date}</p>

@@ -5,14 +5,17 @@ import Projects from "@/components/ux/Projects";
 
 export default function Home() {
   return (
-    <main className="flex justify-center min-h-screen m-32">
+    <main className="flex justify-center min-h-screen m-5 md:m-32">
       {/* FixedCard column */}
-      <div className="w-1/4">
+      <div className="md:w-1/4 hidden md:block">
         <FixedCard />
       </div>
       {/* Info column */}
-      <section className="w-1/2 ml-8">
+      <section className="w-full md:w-1/2 md:ml-8">
         {/* ABOUT ME */}
+        <div className="md:w-1/4 block md:hidden">
+          <FixedCard />
+        </div>
         <div>
           <h2 className="text-3xl font-semibold">About Me</h2>
           <ul className="list-disc gap-2 flex flex-col">
