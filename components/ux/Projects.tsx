@@ -39,7 +39,7 @@ export default function Projects() {
             title: "AP-Tech Landing Page",
             company: 'AP-Techno Solutions',
             date: "09/2025",
-            link: 'https://ap-tech.vercel.app/',
+            link: 'https://ap-techno.vercel.app/',
             imageUrl: APTechno,
         },
         {

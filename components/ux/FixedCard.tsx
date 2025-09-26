@@ -14,7 +14,7 @@ import ProfilePic from '@/app/assets/images/portrait.jpeg'
 
 export default function FixedCard() {
   return (
-    <div className='sticky top-32 w-full h-fit mb-6 md:mb-0 flex flex-col md:justify-start justify-center space-y-3'>
+    <div className='sticky top-32 w-full h-fit mb-6 md:mb-0 flex flex-col md:justify-start justify-center space-y-1'>
         <Image src={ProfilePic} alt="Profile Picture" className="" width={300}/>
         <h1 className='text-2xl font-bold'>Lautaro Chini Peyran.</h1>
         <h3>Full Stack Developer</h3>
@@ -39,9 +39,7 @@ export default function FixedCard() {
                 <li></li>
                 <li></li>
             </ul>
-        </div> */}
-
-       
+        </div> */}       
     </div>
   )
 }
